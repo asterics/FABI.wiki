@@ -55,6 +55,20 @@ If you have further questions, consult the [manual](https://github.com/asterics/
 
 ## Configuration
 
+The key configuration of the FABI firmware is done via the Settingsmanager. The executable is available [here](https://github.com/asterics/FABI/releases/download/v1.0/FabiGUI.exe).
+The software is currently running on Windows only. A GTK version is planned.
+
+The GUI allows you to set different functions for each of the six buttons. For RapidCoding, you need the options "Write Text" and "Press keys":
+
+* **Write Text**:
+If the corresponding button is pressed, this text is sent to the host. By now, it is not possible to use any escape characters (like \n), but we are working on that.
+
+* **Press Keys**:
+This option allows you to assign a complete key combination to a button. A possible variant: CTRL+ALT+DEL. In my case, I used this option for the brackets. The reason is the keyboard layout problem (described later).
+
+
+Some example settings for the brackets only are shown in the following pictures. If you are lucky and you are used to an US layout, you can use the first setting. Other layout types might have different settings than the shown, these settings are for a German keyboard layout.
+
 ![Settings for an US keyboard, described in the text](https://github.com/asterics/FABI/blob/master/img/FabiGUI1.png "Settings for US keyboard layout")
 ![Settings for a German keyboard, described in the text](https://github.com/asterics/FABI/blob/master/img/FabiGUI2.png "Settings for German keyboard layout")
 
