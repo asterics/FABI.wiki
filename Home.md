@@ -9,5 +9,14 @@ Most of the information is located in the user manual (https://github.com/asteri
 
 People with physical disabilities might need different solutions than the FABI. In this case, you should have a look at our other projects:
 
+**FLipmouse**
+
+A zero-force joystick, which is operated either by mouth or by finger:
+
 https://github.com/asterics/FLipmouse
+
+**AsTeRICS**
+
+AsTeRICS is a software framework, which allows rapid development of a wide spreaded range of assistive solutions:
+
 https://github.com/asterics/AsTeRICS
