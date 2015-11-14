@@ -7,6 +7,15 @@ The current hardware is a prototype, made of wood. If you prefer an acrylic glas
 
 ## Hardware
 
+To built your own RapidCoding device, you need following parts:
+
+* 1 compatible microcontroller board. FABI currently supports either a Teensy++ 2.0 or an "Arduino Pro Micro" (Arduino clone, [Aliexpres](http://www.aliexpress.com/item/Mini-Leonardo-Pro-Micro-ATmega32U4-5V-16MHz-Module-For-Arduino-Best-Quality/32284746884.html?spm=2114.01020208.3.2.HQbOPU&ws_ab_test=searchweb201556_7_79_78_77_91_80,searchweb201644_5,searchweb201560_9) )
+* 6 buttons. You can use all buttons with a NO configuration (normally opened). Currently I can't find them on Aliexpress.
+* About 40cm of flat wire (at least 7 pins)
+* Wood or acrylic glass for the housing. Spruce wood might be easy to work with, but it is very fragile.
+
+All in all, the material costs are about 10-15$.
+
 I had a piece of spruce wood at home, so I used this material for the first prototype. Unfortunately, I don't have very good tools for drilling 30mm holes (necessary for the buttons), so it doesn't look that professional.
 
 How to built your own RapidCoding device:
@@ -40,7 +49,9 @@ How to built your own RapidCoding device:
 
 ## Software
 
+The initial firmware upload is straight-forward. Open the Arduino Sketch (located [here](https://github.com/asterics/FABI/tree/master/FabiWare), set the correct board (the Arduino clone uses "Arduino/Genuino Micro") and press "Upload".
 
+If you have further questions, consult the [manual](https://github.com/asterics/FABI/blob/master/FABI%20flexible%20assistive%20button%20interface.pdf).
 
 ## Configuration
 
