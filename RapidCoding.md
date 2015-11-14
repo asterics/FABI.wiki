@@ -13,7 +13,7 @@ How to built your own RapidCoding device:
 
 * Grab a piece of wood
 * Cut it to 370x100mm
-* If you want a sophisticating device: engrave something (I engraved the hackaday logo)
+* If you want a sophisticating device: engrave something (I engraved the hackaday logo). You can use
 ![Piece of wood as the RapidCoding housing, with the template for the hackaday logo, which is engraved](https://github.com/asterics/FABI/blob/master/img/1.jpg "Raw piece of wood, with the template of the hackaday logo to be engraved with the shown Dremel tool")
 * Drill 6 holes for the buttons (diameter: 30mm). In my case, I used a 6mm drill. The result is not perfect, because the small bases broke (as seen in the picture).
 
@@ -21,19 +21,20 @@ How to built your own RapidCoding device:
 
 * Glue the microcontroller to the wood
 * Solder all seven wires to the microcontroller
+
+![Closeup of the mounted microcontroller board, an Arduino compatible Pro Micro](https://github.com/asterics/FABI/blob/master/img/6.jpg "Arduino compatible Pro Micro with soldered flat cable")
+
 * You might use Scotch tape to fix the wires until they are glued at the end
 * Solder the wires to each button (one signal and one GND wire). If you don't want to split up the flat cable each button, tap the GND wire. Just use your solder iron to burn the isolation.
 
 
-
-* Glue the wires to the wood
-
-
-
 ![Closeup of one button and the cables](https://github.com/asterics/FABI/blob/master/img/3.jpg "Mounted button with the flat cable")
 ![Closeup of the middle button with the GND tap](https://github.com/asterics/FABI/blob/master/img/4.jpg "Middle button with GND tap")
+
+* Glue the wires to the wood
+* **FINISHED:**
+
 ![Full picture of the RapidCoding bottom side](https://github.com/asterics/FABI/blob/master/img/5.jpg "Bottom side")
-![Closeup of the mounted microcontroller board, an Arduino compatible Pro Micro](https://github.com/asterics/FABI/blob/master/img/6.jpg "Arduino compatible Pro Micro with soldered flat cable")
 ![Rapidcoding placed on my office desk](https://github.com/asterics/FABI/blob/master/img/9.jpg "RapidCoding on my desk")
 
 
