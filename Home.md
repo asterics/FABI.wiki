@@ -20,3 +20,13 @@ https://github.com/asterics/FLipmouse
 AsTeRICS is a software framework, which allows rapid development of a wide spreaded range of assistive solutions:
 
 https://github.com/asterics/AsTeRICS
+
+## Examples
+
+### RapidCoding
+
+This piece of hardware was built to increase the coding efficiency. This might not apply to all types of keyboards, but a German keyboard layout is a little bit annoying for coding:
+
+The brackets are only available with a modifier key (German layout: right Alt/AltGr for curly and angle brackets). This is quite slowing down...
+
+If you want to speed up your hacking, please visit the wiki page for :
