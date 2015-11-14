@@ -74,7 +74,15 @@ Some example settings for the brackets only are shown in the following pictures.
 
 ### Remarks on keyboard layouts
 
+
+
 ## Outlook
 
+There are still some disadvantages/bugs of the GUI, these should be fixed.
+Unfortunately, I can't change the problem with the keyboard layouts.
 
+For the near future: I will manufacture one RapidCoding board made of acrylic glass. The pictures will be added here.
 
+If you have anything to contribute (either a found bug, improvement ideas or anything else), please use the Github issue page!
+
+**Hope you have fun!**
