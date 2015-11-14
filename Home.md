@@ -29,4 +29,4 @@ This piece of hardware was built to increase the coding efficiency. This might n
 
 The brackets are only available with a modifier key (German layout: right Alt/AltGr for curly and angle brackets). This is quite slowing down...
 
-If you want to speed up your hacking, please visit the wiki page for :
+If you want to speed up your hacking, please visit the wiki page for [RapidCoding](https://github.com/asterics/FABI/wiki/RapidCoding).
