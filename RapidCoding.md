@@ -10,7 +10,7 @@ The current hardware is a prototype, made of wood. If you prefer an acrylic glas
 To built your own RapidCoding device, you need following parts:
 
 * 1 compatible microcontroller board. FABI currently supports either a Teensy++ 2.0 or an "Arduino Pro Micro" (Arduino clone, [Aliexpres](http://www.aliexpress.com/item/Mini-Leonardo-Pro-Micro-ATmega32U4-5V-16MHz-Module-For-Arduino-Best-Quality/32284746884.html?spm=2114.01020208.3.2.HQbOPU&ws_ab_test=searchweb201556_7_79_78_77_91_80,searchweb201644_5,searchweb201560_9) )
-* 6 buttons. You can use all buttons with a NO configuration (normally opened, )
+* 6 buttons. You can use all buttons with a NO configuration (normally opened, [Aliexpress](http://www.aliexpress.com/item/10-PCS-lot-30mm-Round-Arcade-Push-Button-with-plastic-switch-Perfect-Replace-SANWA-OBSF-30/1487265927.html?spm=2114.01020208.3.40.eDHMww&ws_ab_test=searchweb201556_2_79_78_77_91_80,searchweb201644_5,searchweb201560_9))
 * About 40cm of flat wire (at least 7 pins)
 * Wood or acrylic glass for the housing. Spruce wood might be easy to work with, but it is very fragile.
 
